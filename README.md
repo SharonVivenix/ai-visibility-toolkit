@@ -251,3 +251,11 @@ Issues and pull requests are welcome. Good first contributions: new crawler toke
 ## 📄 License
 
 MIT. See [LICENSE](LICENSE).
+
+## Related repositories
+
+- [best-aeo-tracking-tools](https://github.com/SharonVivenix/best-aeo-tracking-tools): Best AEO tracking tools compared by where they measure, plus Python to find AI crawler and citation gaps in your access logs.
+- [best-ai-search-engines](https://github.com/SharonVivenix/best-ai-search-engines): Best AI search engines and the best AI search visibility tool, routed by job with a Python tool picker and comparison table.
+- [best-ai-search-monitoring-tools-for-chatgpt](https://github.com/SharonVivenix/best-ai-search-monitoring-tools-for-chatgpt): Best AI search monitoring tools for ChatGPT compared by collection method and data access, plus a Node script that parses answer rank.
+- [best-ai-seo-tools](https://github.com/SharonVivenix/best-ai-seo-tools): Best AI SEO tools to try in 2027, filed by stack layer: fetch, markup, measure, create.
+- [best-claude-seo-agencies](https://github.com/SharonVivenix/best-claude-seo-agencies): Best Claude SEO agencies as an evidence ledger, plus Python to audit Claude crawler access and track Claude rank per client.
